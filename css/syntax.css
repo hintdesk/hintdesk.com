@@ -1,152 +1,76 @@
-/* Rouge Syntax Highlighting - Clean Monochromatic Tech Theme */
+/* Rouge Syntax Highlighting - Dark Monochromatic Tech Theme */
 
 .highlight table td { padding: 5px; }
 .highlight table pre { margin: 0; }
 .highlight {
-  color: #27272a;
-  background-color: #f4f4f5;
+  color: #e4e4e7;
+  background-color: #0c0e14;
 }
-.highlight .c { color: #71717a; font-style: italic }
-.highlight .err { color: #dc2626 }
-.highlight .g { color: #27272a }
-.highlight .k { color: #09090b; font-weight: 700 }
-.highlight .l { color: #52525b }
-.highlight .n { color: #18181b }
-.highlight .o { color: #71717a }
-.highlight .x { color: #52525b }
-.highlight .p { color: #52525b }
-.highlight .cm { color: #71717a; font-style: italic }
-.highlight .cp { color: #18181b; font-weight: 600 }
-.highlight .c1 { color: #71717a; font-style: italic }
-.highlight .cs { color: #71717a; font-style: italic }
-.highlight .gd { color: #dc2626 }
+.highlight .c { color: #71717a }
+.highlight .err { color: #f87171 }
+.highlight .g { color: #e4e4e7 }
+.highlight .k { color: #ffffff; font-weight: 700 }
+.highlight .l { color: #a1a1aa }
+.highlight .n { color: #f4f4f5 }
+.highlight .o { color: #a1a1aa }
+.highlight .x { color: #a1a1aa }
+.highlight .p { color: #a1a1aa }
+.highlight .cm { color: #71717a }
+.highlight .cp { color: #f4f4f5; font-weight: 600 }
+.highlight .c1 { color: #71717a }
+.highlight .cs { color: #71717a }
+.highlight .gd { color: #f87171 }
 .highlight .ge { font-style: italic }
-.highlight .gr { color: #dc2626 }
-.highlight .gh { color: #18181b; font-weight: bold }
-.highlight .gi { color: #27272a; font-weight: 600 }
+.highlight .gr { color: #f87171 }
+.highlight .gh { color: #ffffff; font-weight: bold }
+.highlight .gi { color: #e4e4e7 }
 .highlight .go { color: #71717a }
 .highlight .gp { color: #71717a }
 .highlight .gs { font-weight: bold }
-.highlight .gu { color: #18181b; font-weight: bold }
-.highlight .gt { color: #dc2626 }
-.highlight .kc { color: #09090b; font-weight: 700 }
-.highlight .kd { color: #09090b; font-weight: 700 }
-.highlight .kn { color: #09090b; font-weight: 700 }
-.highlight .kp { color: #09090b; font-weight: 600 }
-.highlight .kr { color: #09090b; font-weight: 700 }
-.highlight .kt { color: #27272a; font-weight: 600 }
-.highlight .ld { color: #3f3f46 }
-.highlight .m { color: #52525b }
-.highlight .s { color: #3f3f46; font-style: italic }
-.highlight .na { color: #18181b }
-.highlight .nb { color: #27272a; font-weight: 600 }
-.highlight .nc { color: #09090b; font-weight: 700 }
-.highlight .no { color: #52525b }
-.highlight .nd { color: #27272a; font-weight: 600 }
-.highlight .ni { color: #18181b }
-.highlight .ne { color: #dc2626; font-weight: bold }
-.highlight .nf { color: #18181b; font-weight: 600 }
-.highlight .nl { color: #18181b }
-.highlight .nn { color: #18181b }
-.highlight .nx { color: #18181b }
-.highlight .py { color: #18181b }
-.highlight .nt { color: #09090b; font-weight: 700 }
-.highlight .nv { color: #27272a }
-.highlight .ow { color: #09090b; font-weight: 600 }
+.highlight .gu { color: #ffffff; font-weight: bold }
+.highlight .gt { color: #f87171 }
+.highlight .kc { color: #ffffff; font-weight: 700 }
+.highlight .kd { color: #ffffff; font-weight: 700 }
+.highlight .kn { color: #ffffff; font-weight: 700 }
+.highlight .kp { color: #ffffff; font-weight: 600 }
+.highlight .kr { color: #ffffff; font-weight: 700 }
+.highlight .kt { color: #e4e4e7; font-weight: 600 }
+.highlight .ld { color: #d4d4d8 }
+.highlight .m { color: #a1a1aa }
+.highlight .s { color: #d4d4d8 }
+.highlight .na { color: #f4f4f5 }
+.highlight .nb { color: #e4e4e7 }
+.highlight .nc { color: #ffffff; font-weight: 700 }
+.highlight .no { color: #a1a1aa }
+.highlight .nd { color: #e4e4e7 }
+.highlight .ni { color: #f4f4f5 }
+.highlight .ne { color: #f87171; font-weight: bold }
+.highlight .nf { color: #ffffff; font-weight: 600 }
+.highlight .nl { color: #f4f4f5 }
+.highlight .nn { color: #f4f4f5 }
+.highlight .nx { color: #f4f4f5 }
+.highlight .py { color: #f4f4f5 }
+.highlight .nt { color: #ffffff; font-weight: 700 }
+.highlight .nv { color: #e4e4e7 }
+.highlight .ow { color: #ffffff; font-weight: 600 }
 .highlight .w { color: #71717a }
-.highlight .mf { color: #52525b }
-.highlight .mh { color: #52525b }
-.highlight .mi { color: #52525b }
-.highlight .mo { color: #52525b }
-.highlight .sb { color: #3f3f46 }
-.highlight .sc { color: #3f3f46 }
-.highlight .sd { color: #71717a; font-style: italic }
-.highlight .s2 { color: #3f3f46 }
-.highlight .se { color: #18181b; font-weight: 600 }
-.highlight .sh { color: #3f3f46 }
-.highlight .si { color: #3f3f46 }
-.highlight .sx { color: #3f3f46 }
-.highlight .sr { color: #3f3f46 }
-.highlight .s1 { color: #3f3f46 }
-.highlight .ss { color: #18181b }
-.highlight .bp { color: #27272a }
-.highlight .vc { color: #18181b }
-.highlight .vg { color: #18181b }
-.highlight .vi { color: #18181b }
-.highlight .il { color: #52525b }
-
-/* Dark Mode Syntax */
-@media (prefers-color-scheme: dark) {
-  .highlight {
-    color: #e4e4e7;
-    background-color: #0c0e14;
-  }
-  .highlight .c { color: #71717a }
-  .highlight .err { color: #f87171 }
-  .highlight .g { color: #e4e4e7 }
-  .highlight .k { color: #ffffff; font-weight: 700 }
-  .highlight .l { color: #a1a1aa }
-  .highlight .n { color: #f4f4f5 }
-  .highlight .o { color: #a1a1aa }
-  .highlight .x { color: #a1a1aa }
-  .highlight .p { color: #a1a1aa }
-  .highlight .cm { color: #71717a }
-  .highlight .cp { color: #f4f4f5; font-weight: 600 }
-  .highlight .c1 { color: #71717a }
-  .highlight .cs { color: #71717a }
-  .highlight .gd { color: #f87171 }
-  .highlight .ge { font-style: italic }
-  .highlight .gr { color: #f87171 }
-  .highlight .gh { color: #ffffff; font-weight: bold }
-  .highlight .gi { color: #e4e4e7 }
-  .highlight .go { color: #71717a }
-  .highlight .gp { color: #71717a }
-  .highlight .gs { font-weight: bold }
-  .highlight .gu { color: #ffffff; font-weight: bold }
-  .highlight .gt { color: #f87171 }
-  .highlight .kc { color: #ffffff; font-weight: 700 }
-  .highlight .kd { color: #ffffff; font-weight: 700 }
-  .highlight .kn { color: #ffffff; font-weight: 700 }
-  .highlight .kp { color: #ffffff; font-weight: 600 }
-  .highlight .kr { color: #ffffff; font-weight: 700 }
-  .highlight .kt { color: #e4e4e7; font-weight: 600 }
-  .highlight .ld { color: #d4d4d8 }
-  .highlight .m { color: #a1a1aa }
-  .highlight .s { color: #d4d4d8 }
-  .highlight .na { color: #f4f4f5 }
-  .highlight .nb { color: #e4e4e7 }
-  .highlight .nc { color: #ffffff; font-weight: 700 }
-  .highlight .no { color: #a1a1aa }
-  .highlight .nd { color: #e4e4e7 }
-  .highlight .ni { color: #f4f4f5 }
-  .highlight .ne { color: #f87171; font-weight: bold }
-  .highlight .nf { color: #ffffff; font-weight: 600 }
-  .highlight .nl { color: #f4f4f5 }
-  .highlight .nn { color: #f4f4f5 }
-  .highlight .nx { color: #f4f4f5 }
-  .highlight .py { color: #f4f4f5 }
-  .highlight .nt { color: #ffffff; font-weight: 700 }
-  .highlight .nv { color: #e4e4e7 }
-  .highlight .ow { color: #ffffff; font-weight: 600 }
-  .highlight .w { color: #71717a }
-  .highlight .mf { color: #a1a1aa }
-  .highlight .mh { color: #a1a1aa }
-  .highlight .mi { color: #a1a1aa }
-  .highlight .mo { color: #a1a1aa }
-  .highlight .sb { color: #d4d4d8 }
-  .highlight .sc { color: #d4d4d8 }
-  .highlight .sd { color: #71717a }
-  .highlight .s2 { color: #d4d4d8 }
-  .highlight .se { color: #ffffff }
-  .highlight .sh { color: #d4d4d8 }
-  .highlight .si { color: #d4d4d8 }
-  .highlight .sx { color: #d4d4d8 }
-  .highlight .sr { color: #d4d4d8 }
-  .highlight .s1 { color: #d4d4d8 }
-  .highlight .ss { color: #ffffff }
-  .highlight .bp { color: #e4e4e7 }
-  .highlight .vc { color: #f4f4f5 }
-  .highlight .vg { color: #f4f4f5 }
-  .highlight .vi { color: #f4f4f5 }
-  .highlight .il { color: #a1a1aa }
-}
+.highlight .mf { color: #a1a1aa }
+.highlight .mh { color: #a1a1aa }
+.highlight .mi { color: #a1a1aa }
+.highlight .mo { color: #a1a1aa }
+.highlight .sb { color: #d4d4d8 }
+.highlight .sc { color: #d4d4d8 }
+.highlight .sd { color: #71717a }
+.highlight .s2 { color: #d4d4d8 }
+.highlight .se { color: #ffffff }
+.highlight .sh { color: #d4d4d8 }
+.highlight .si { color: #d4d4d8 }
+.highlight .sx { color: #d4d4d8 }
+.highlight .sr { color: #d4d4d8 }
+.highlight .s1 { color: #d4d4d8 }
+.highlight .ss { color: #ffffff }
+.highlight .bp { color: #e4e4e7 }
+.highlight .vc { color: #f4f4f5 }
+.highlight .vg { color: #f4f4f5 }
+.highlight .vi { color: #f4f4f5 }
+.highlight .il { color: #a1a1aa }

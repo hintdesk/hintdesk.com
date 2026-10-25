@@ -1,86 +1,48 @@
-/* Modern Developer Engineering Blog Stylesheet
-   Theme: Minimalist Monochromatic Dark Tech (Zinc & Carbon)
-   Dual light/dark mode, WCAG AA compliant, zero slop
-*/
+/* Modern Developer Engineering Blog Stylesheet: Dark Tech (Zinc & Carbon) */
 
 :root {
-  --bg-canvas: #fafafa;
-  --bg-surface: #ffffff;
-  --bg-surface-elevated: #f4f4f5;
-  --bg-subtle: #f4f4f5;
-  --bg-hover: #e4e4e7;
-  
-  --text-primary: #18181b;
-  --text-secondary: #3f3f46;
+  color-scheme: dark;
+  --bg-canvas: #090a0f;
+  --bg-surface: #12151e;
+  --bg-surface-elevated: #181c28;
+  --bg-subtle: #161a25;
+  --bg-hover: #1e2434;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #a1a1aa;
   --text-muted: #71717a;
-  
-  --border-subtle: #e4e4e7;
-  --border-strong: #d4d4d8;
-  --border-hover: #18181b;
-  
-  --accent: #18181b;
-  --accent-hover: #3f3f46;
-  --accent-subtle: rgba(24, 24, 27, 0.06);
-  --accent-border: rgba(24, 24, 27, 0.25);
-  
-  --nav-bg: rgba(250, 250, 250, 0.88);
-  --badge-bg: #e4e4e7;
-  --badge-text: #27272a;
-  
-  --code-bg: #f4f4f5;
-  --code-border: #e4e4e7;
-  --code-inline-bg: #f4f4f5;
-  --code-inline-text: #18181b;
-  
+
+  --border-subtle: #1e2330;
+  --border-strong: #2e3648;
+  --border-hover: #52525b;
+
+  --accent: #f8fafc;
+  --accent-hover: #e2e8f0;
+  --accent-subtle: rgba(248, 250, 252, 0.08);
+  --accent-border: rgba(248, 250, 252, 0.25);
+
+  --nav-bg: rgba(9, 10, 15, 0.88);
+  --badge-bg: #181c28;
+  --badge-text: #a1a1aa;
+
+  --code-bg: #0c0e14;
+  --code-border: #1e2330;
+  --code-inline-bg: #181c28;
+  --code-inline-text: #e2e8f0;
+
   --radius-sm: 6px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-full: 9999px;
-  
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
-  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.02);
-  --shadow-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
-  
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-card-hover: 0 12px 30px -8px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.12);
+
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", Helvetica, Arial, sans-serif;
   --font-mono: "JetBrains Mono", "SF Mono", "Geist Mono", Consolas, Menlo, monospace;
-  
-  --container-width: 760px;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-canvas: #090a0f;
-    --bg-surface: #12151e;
-    --bg-surface-elevated: #181c28;
-    --bg-subtle: #161a25;
-    --bg-hover: #1e2434;
-    
-    --text-primary: #f8fafc;
-    --text-secondary: #a1a1aa;
-    --text-muted: #71717a;
-    
-    --border-subtle: #1e2330;
-    --border-strong: #2e3648;
-    --border-hover: #52525b;
-    
-    --accent: #f8fafc;
-    --accent-hover: #e2e8f0;
-    --accent-subtle: rgba(248, 250, 252, 0.08);
-    --accent-border: rgba(248, 250, 252, 0.25);
-    
-    --nav-bg: rgba(9, 10, 15, 0.88);
-    --badge-bg: #181c28;
-    --badge-text: #a1a1aa;
-    
-    --code-bg: #0c0e14;
-    --code-border: #1e2330;
-    --code-inline-bg: #181c28;
-    --code-inline-text: #e2e8f0;
-    
-    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
-    --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.35);
-    --shadow-card-hover: 0 12px 30px -8px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.12);
-  }
+  --container-width: 760px;
 }
 
 /* Base Reset & Box Sizing */
