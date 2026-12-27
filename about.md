@@ -33,6 +33,10 @@ For archived historical posts from earlier versions of this blog, you can visit 
 <!-- markdownlint-disable MD033 -->
 <div class="showcase-grid">
   <div class="showcase-card">
+    <h4><a href="https://hintdesk.github.io/dbranking/" target="_blank" rel="noopener noreferrer">DbRanking</a></h4>
+    <p>Three perspectives on database popularity, brought together into one monthly ranking.</p>
+  </div>
+  <div class="showcase-card">
     <h4><a href="https://github.com/hintdesk/elasmon" target="_blank" rel="noopener noreferrer">Elasmon</a></h4>
     <p>ElasMon is a standalone desktop application for real-time Elasticsearch monitoring.</p>
   </div>
