@@ -1,9 +1,9 @@
 {% assign icon = include.icon | default : '' %}
-{% assign alt = include.alt | default : '' %}
+{% assign class = include.class | default : 'article-card-icon' %}
 
-{% if site.icons.enabled and icon.size > 0 and alt.size > 0 %}
+{% if site.icons.enabled and icon.size > 0 %}
 {% assign src = site.data.icons[icon].src | default : '' %}
 {% if src.size > 0 %}
-<img class="article-card-icon" src="{{ site.baseurl }}{{ src }}" alt="{{ alt }}" />
+<img class="{{ class }}" src="{{ site.baseurl }}{{ src }}" alt="{{ include.alt }}" width="40" height="40" loading="lazy" />
 {% endif %}
 {% endif %}

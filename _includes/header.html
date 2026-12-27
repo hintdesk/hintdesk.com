@@ -1,13 +1,13 @@
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="site-header-inner">
-    <div class="site-branding">
-      <a href="{{ site.baseurl }}/" class="site-logo-link">
-        {% if site.logo-motif.enabled and site.logo-motif.src.size > 0 %}
-        <img class="site-logo-img" src="{{ site.baseurl }}{{ site.logo-motif.src }}" alt="{{ site.title }}" />
-        {% endif %}
-        <span>{{ site.title }}</span>
-      </a>
-    </div>
+    <a href="{{ site.baseurl }}/" class="site-logo-link">
+      {% if site.logo-motif.enabled and site.logo-motif.src.size > 0 %}
+      <img class="site-logo-img" src="{{ site.baseurl }}{{ site.logo-motif.src }}" alt="" />
+      {% endif %}
+      <span class="site-logo-mark" aria-hidden="true">~/</span>
+      <span>{{ site.title }}</span>
+    </a>
 
     <nav class="site-nav" aria-label="Main navigation">
       <ul>
@@ -15,7 +15,7 @@
         {% assign current_clean = page.url | remove: '.html' | remove: 'index' | append: '/' | replace: '//', '/' %}
         {% assign link_clean = item.url | remove: '.html' | remove: 'index' | append: '/' | replace: '//', '/' %}
         <li>
-          <a href="{{ site.baseurl }}{{ item.url }}" {% if current_clean == link_clean %}class="active"{% endif %}>
+          <a href="{{ site.baseurl }}{{ item.url }}" {% if current_clean == link_clean %}class="active" aria-current="page"{% endif %}>
             {{ item.name }}
           </a>
         </li>

@@ -6,11 +6,11 @@
 
   <body>
     {% include header.html %}
-    
-    <main class="container">
+
+    <main id="main" class="container{% if page.layout == 'home' %} container-wide{% endif %}">
       {{ content }}
     </main>
-    
+
     {% include footer.html %}
 
     {% include analytics.html %}

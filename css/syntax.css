@@ -1,76 +1,44 @@
-/* Rouge Syntax Highlighting - Dark Monochromatic Tech Theme */
+/* Rouge syntax highlighting: muted palette tuned to the amber accent */
 
+.highlight { color: #e4e4e7; background-color: #101013; }
 .highlight table td { padding: 5px; }
 .highlight table pre { margin: 0; }
-.highlight {
-  color: #e4e4e7;
-  background-color: #0c0e14;
-}
-.highlight .c { color: #71717a }
-.highlight .err { color: #f87171 }
-.highlight .g { color: #e4e4e7 }
-.highlight .k { color: #ffffff; font-weight: 700 }
-.highlight .l { color: #a1a1aa }
-.highlight .n { color: #f4f4f5 }
-.highlight .o { color: #a1a1aa }
-.highlight .x { color: #a1a1aa }
-.highlight .p { color: #a1a1aa }
-.highlight .cm { color: #71717a }
-.highlight .cp { color: #f4f4f5; font-weight: 600 }
-.highlight .c1 { color: #71717a }
-.highlight .cs { color: #71717a }
-.highlight .gd { color: #f87171 }
-.highlight .ge { font-style: italic }
-.highlight .gr { color: #f87171 }
-.highlight .gh { color: #ffffff; font-weight: bold }
-.highlight .gi { color: #e4e4e7 }
-.highlight .go { color: #71717a }
-.highlight .gp { color: #71717a }
-.highlight .gs { font-weight: bold }
-.highlight .gu { color: #ffffff; font-weight: bold }
-.highlight .gt { color: #f87171 }
-.highlight .kc { color: #ffffff; font-weight: 700 }
-.highlight .kd { color: #ffffff; font-weight: 700 }
-.highlight .kn { color: #ffffff; font-weight: 700 }
-.highlight .kp { color: #ffffff; font-weight: 600 }
-.highlight .kr { color: #ffffff; font-weight: 700 }
-.highlight .kt { color: #e4e4e7; font-weight: 600 }
-.highlight .ld { color: #d4d4d8 }
-.highlight .m { color: #a1a1aa }
-.highlight .s { color: #d4d4d8 }
-.highlight .na { color: #f4f4f5 }
-.highlight .nb { color: #e4e4e7 }
-.highlight .nc { color: #ffffff; font-weight: 700 }
-.highlight .no { color: #a1a1aa }
-.highlight .nd { color: #e4e4e7 }
-.highlight .ni { color: #f4f4f5 }
-.highlight .ne { color: #f87171; font-weight: bold }
-.highlight .nf { color: #ffffff; font-weight: 600 }
-.highlight .nl { color: #f4f4f5 }
-.highlight .nn { color: #f4f4f5 }
-.highlight .nx { color: #f4f4f5 }
-.highlight .py { color: #f4f4f5 }
-.highlight .nt { color: #ffffff; font-weight: 700 }
-.highlight .nv { color: #e4e4e7 }
-.highlight .ow { color: #ffffff; font-weight: 600 }
-.highlight .w { color: #71717a }
-.highlight .mf { color: #a1a1aa }
-.highlight .mh { color: #a1a1aa }
-.highlight .mi { color: #a1a1aa }
-.highlight .mo { color: #a1a1aa }
-.highlight .sb { color: #d4d4d8 }
-.highlight .sc { color: #d4d4d8 }
-.highlight .sd { color: #71717a }
-.highlight .s2 { color: #d4d4d8 }
-.highlight .se { color: #ffffff }
-.highlight .sh { color: #d4d4d8 }
-.highlight .si { color: #d4d4d8 }
-.highlight .sx { color: #d4d4d8 }
-.highlight .sr { color: #d4d4d8 }
-.highlight .s1 { color: #d4d4d8 }
-.highlight .ss { color: #ffffff }
-.highlight .bp { color: #e4e4e7 }
-.highlight .vc { color: #f4f4f5 }
-.highlight .vg { color: #f4f4f5 }
-.highlight .vi { color: #f4f4f5 }
-.highlight .il { color: #a1a1aa }
+
+/* Comments */
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs, .highlight .sd { color: #6e6e78; font-style: italic; }
+.highlight .cp { color: #a1a1aa; }
+
+/* Keywords */
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .ow { color: #f5c96b; }
+.highlight .kt { color: #8fd3e8; }
+
+/* Strings */
+.highlight .s, .highlight .sb, .highlight .sc, .highlight .s2, .highlight .s1, .highlight .sh, .highlight .sx, .highlight .ld { color: #a8d49a; }
+.highlight .si, .highlight .se, .highlight .sr, .highlight .ss { color: #c9e3a5; }
+
+/* Numbers and constants */
+.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .il, .highlight .no { color: #f0a7a0; }
+
+/* Names */
+.highlight .n, .highlight .nx, .highlight .py, .highlight .nl, .highlight .ni, .highlight .nn { color: #e4e4e7; }
+.highlight .nf, .highlight .fm { color: #8fd3e8; }
+.highlight .nc, .highlight .ne { color: #8fd3e8; font-weight: 600; }
+.highlight .nb, .highlight .bp { color: #b9b9c2; }
+.highlight .na { color: #b4c7f0; }
+.highlight .nt { color: #f5c96b; }
+.highlight .nd { color: #c9e3a5; }
+.highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi { color: #b4c7f0; }
+
+/* Punctuation and operators */
+.highlight .o, .highlight .p, .highlight .x, .highlight .l { color: #9b9ba5; }
+.highlight .w { color: #6e6e78; }
+
+/* Generic (diffs, shell prompts) */
+.highlight .gd { color: #f0a7a0; }
+.highlight .gi { color: #f5c96b; }
+.highlight .ge { font-style: italic; }
+.highlight .gs { font-weight: 600; }
+.highlight .gh, .highlight .gu { color: #ededf0; font-weight: 600; }
+.highlight .go, .highlight .gp { color: #6e6e78; }
+.highlight .gr, .highlight .gt, .highlight .err { color: #f0a7a0; }
+.highlight .g { color: #e4e4e7; }

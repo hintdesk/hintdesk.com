@@ -57,13 +57,16 @@ footer-menu:
 
 # Homepage
 homepage:
-  # header-text: 'Hintdesk is the personal website of Tri Nguyen'
+  header-text: 'Notes on building and running software.'
+  hero-text: 'Step-by-step guides, useful commands and solutions to problems worth remembering.'
+  hero-links:
+  - { name: 'GitHub', url: 'https://github.com/hintdesk' }
   intro-text: 'I am a software engineer based in Bayern, Germany. 
               I maintain this blog to document practical notes, solutions, and engineering ideas. 
               Feel free to explore the full collection in the <a href="/articles/">archives</a>.'
   #intro-image: 'intro.png'
   latest-articles-enabled: true
-  #latest-articles-title-text: 'Latest Articles'
+  latest-articles-title-text: 'Latest writing'
   latest-articles-link-enabled: true
   latest-articles-link-url: '/articles/'
   latest-articles-link-text: 'View all articles'

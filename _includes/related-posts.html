@@ -1,7 +1,7 @@
 {% if site.related-posts.enabled and page.tags.size > 0 %}
-<section class="related-posts">
-    <h3>{{ site.related-posts.header-text }}</h3>
-    
+<section class="related-posts" aria-labelledby="related-heading">
+    <h2 id="related-heading">{{ site.related-posts.header-text }}</h2>
+
     {% assign relatedPosts = 0 %}
 
     <div class="article-list">
@@ -15,7 +15,7 @@
                 {% endif %}
             {% endif %}
         {% endfor %}
-        
+
         {% if matches > 0 %}
             {%
                 include article-summary.html
@@ -37,11 +37,7 @@
     </div>
 
     {% if relatedPosts == 0 %}
-    <p>
-        <small>
-            {{ site.related-posts.no-related-articles-text }}
-        </small>
-    </p>
+    <p class="related-empty">{{ site.related-posts.no-related-articles-text }} <a href="{{ site.baseurl }}/articles/">Browse the archive</a>.</p>
     {% endif %}
 </section>
 {% endif %}

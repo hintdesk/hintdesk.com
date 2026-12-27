@@ -2,26 +2,31 @@
 layout: default
 ---
 
+<div class="reading-progress" aria-hidden="true"></div>
+
 <article class="post">
   {% if page.title.size > 0 %}
-    <header class="page-header">
-      {% if page.icon.size > 0 %}
-        {%
-          include icon.html
-          icon=page.icon
-          alt=page.title
-        %}
-      {% endif %}
+    <header class="post-header">
+      <a class="back-link" href="{{ site.baseurl }}/articles/"><span aria-hidden="true">&larr;</span> All articles</a>
 
-      <h1>{{ page.title }}</h1>
+      <div class="post-title-row">
+        {% if page.icon.size > 0 %}
+          {% include icon.html icon=page.icon alt="" class="post-header-icon" %}
+        {% endif %}
+        <h1>{{ page.title }}</h1>
+      </div>
 
-      {% if page.author.size > 0 %}
-        {%
-          include written-on.html
-          date=page.date
-          author=page.author
-        %}
-      {% endif %}
+      {% assign words = content | strip_html | number_of_words %}
+      {% assign minutes = words | divided_by: 200 | at_least: 1 %}
+      <div class="post-meta">
+        {% include written-on.html date=page.date author=page.author %}
+        <span>{{ minutes }} min read</span>
+        {% if page.tags.size > 0 %}
+        <ul class="post-tags" aria-label="Tags">
+          {% for tag in page.tags %}<li>#{{ tag }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+      </div>
     </header>
   {% endif %}
 
@@ -29,16 +34,16 @@ layout: default
     {{ content }}
   </div>
 
-  <div class="post-discussion-card">
+  <aside class="post-discussion-card">
     <div>
       <strong>Have feedback or questions?</strong>
       <p>Start a discussion or share your thoughts on GitHub.</p>
     </div>
-    <a class="post-discussion-btn" href="https://github.com/hintdesk/hintdesk.com/discussions" target="_blank" rel="noopener noreferrer">
+    <a class="btn" href="https://github.com/hintdesk/hintdesk.com/discussions" target="_blank" rel="noopener noreferrer">
       <span>Discussions</span>
       <span aria-hidden="true">&rarr;</span>
     </a>
-  </div>
+  </aside>
 
   {% include related-posts.html %}
 </article>

@@ -2,25 +2,27 @@
 layout: default
 ---
 
-<section>
-  <div class="page-header">
-    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
-      <h1>{{ site.articles.header-text | default: "All Articles" }}</h1>
-      <span class="section-badge">{{ site.posts.size }} articles</span>
-    </div>
-  </div>
+<section class="archive">
+  <header class="page-header">
+    <h1>{{ site.articles.header-text | default: "All Articles" }}</h1>
+    <p class="page-subtitle">{{ site.posts.size }} articles, newest first.</p>
+  </header>
 
-  <div class="article-list">
-    {% for post in site.posts %}
-    {%
-      include article-summary.html
-      url=post.url
-      title=post.title
-      date=post.date
-      icon=post.icon
-      author=post.author
-      excerpt=post.excerpt
-    %}
-    {% endfor %}
-  </div>
+  {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in years %}
+  <section class="archive-year" aria-labelledby="year-{{ year.name }}">
+    <h2 id="year-{{ year.name }}" class="archive-year-label">{{ year.name }}</h2>
+    <ul class="archive-list">
+      {% for post in year.items %}
+      <li>
+        <a class="archive-item" href="{{ site.baseurl }}{{ post.url }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d" }}</time>
+          <span class="archive-item-title">{{ post.title }}</span>
+          {% include icon.html icon=post.icon alt="" class="archive-item-icon" %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
 </section>
