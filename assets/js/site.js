@@ -1,4 +1,14 @@
 (function () {
+  var header = document.querySelector("[data-site-header]");
+  var sentinel = document.querySelector("[data-header-sentinel]");
+  if (!header || !sentinel || !("IntersectionObserver" in window)) return;
+
+  new IntersectionObserver(function (entries) {
+    header.classList.toggle("is-scrolled", !entries[0].isIntersecting);
+  }).observe(sentinel);
+})();
+
+(function () {
   var stage = document.querySelector("[data-hero-stage]");
   if (!stage) return;
   if (!window.matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches) return;
