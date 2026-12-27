@@ -109,7 +109,7 @@ html {
   -webkit-text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 1.5rem;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -375,22 +375,11 @@ main.container-wide {
   max-width: calc(var(--wide-width) + var(--gutter) * 2);
 }
 
-/* Header: floating pill bar that firms up once the page scrolls (see .is-scrolled in site.js) */
+/* Header: pill bar at the top of the page (not sticky) */
 header.site-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: var(--z-header);
   padding: 0.75rem var(--gutter) 0;
-  pointer-events: none;
-}
-
-.header-sentinel {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 1px;
-  height: 24px;
-  pointer-events: none;
 }
 
 .site-header-inner {
@@ -402,28 +391,9 @@ header.site-header {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  pointer-events: auto;
-  background-color: rgba(20, 20, 23, 0.55);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-full);
-  backdrop-filter: saturate(160%) blur(14px);
-  -webkit-backdrop-filter: saturate(160%) blur(14px);
-  transition: background-color 0.4s var(--ease), border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
-}
-
-.site-header.is-scrolled .site-header-inner {
-  background-color: rgba(20, 20, 23, 0.82);
-  border-color: var(--border-strong);
-  box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.04);
-}
-
-@media (prefers-reduced-transparency: reduce) {
-  .site-header-inner,
-  .site-header.is-scrolled .site-header-inner {
-    background-color: var(--surface);
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-  }
 }
 
 .site-logo-link {
@@ -854,7 +824,7 @@ header.site-header {
 
   .archive-year-label {
     position: sticky;
-    top: 5.5rem;
+    top: 1.5rem;
     align-self: start;
   }
 }
